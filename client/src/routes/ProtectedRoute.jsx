@@ -13,7 +13,7 @@ const ProtectedRoute = ({ allowedRoles }) => {
         );
     }
     
-    // Check Authentication
+    // Check Authentication 
     if (!isAuthenticated || !user) {
         return <Navigate to="/login" replace />;
     }
